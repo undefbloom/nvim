@@ -33,4 +33,9 @@ require("lazy").setup({
   -- automatically check for plugin updates
   checker = { enabled = true },
   change_detection = { notify = false },
+  performance = {
+    rtp = {
+      paths = { vim.env.CONFIG_ROOT },  -- keep the Nix store config on the rtp
+    },
+  },
 })

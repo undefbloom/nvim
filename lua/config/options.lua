@@ -1,3 +1,5 @@
+vim.opt.rtp:prepend(vim.env.CONFIG_ROOT)
+
 -- Disable wrapping
 vim.opt.wrap = false
 
