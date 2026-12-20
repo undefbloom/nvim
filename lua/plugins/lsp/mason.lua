@@ -4,13 +4,14 @@ return {
 		ensure_installed = {
 			"lua_ls",
 			"nil_ls",
+			"nixfmt",
 		},
 	},
 	dependencies = {
 		{
 			"mason-org/mason.nvim",
-			opts = {}
+			opts = {},
 		},
-		"neovim/nvim-lspconfig"
+		"neovim/nvim-lspconfig",
 	},
 }

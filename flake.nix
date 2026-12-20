@@ -35,6 +35,7 @@
             # LSPs
             lua-language-server
             stylua
+            nixfmt
 
             # other tools
             lua5_1
