@@ -4,7 +4,6 @@ return {
 		ensure_installed = {
 			"lua_ls",
 			"nil_ls",
-			"nixfmt",
 		},
 	},
 	dependencies = {
